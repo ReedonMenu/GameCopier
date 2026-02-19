@@ -1,10 +1,12 @@
 # GameCopier
 
-A **local Roblox game backup copier** protected by a custom API key.
+A Roblox game backup toolkit with:
+- a Python CLI for protected local backups
+- an advanced animated HTML control-center UI
 
-> This project is for backing up Roblox game files that you already own and exported locally (`.rbxl` / `.rbxlx`).
+> Use this only for place files you own and exported locally (`.rbxl` / `.rbxlx`).
 
-## Quick start
+## Python CLI quick start
 
 1. Generate your API key:
 
@@ -20,6 +22,14 @@ python3 roblox_game_copier.py copy \
   --source ./MyGame.rbxl \
   --out-dir ./backups
 ```
+
+## Advanced UI quick start
+
+Open `index.html` in your browser for a modern control center with:
+- glowing glassmorphism layout
+- animated starfield background
+- ripple click animation on buttons
+- live status and simulated backup action flow
 
 ## Run tests
 
