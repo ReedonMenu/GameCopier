@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GameCopier Control Center</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="starfield" aria-hidden="true"></canvas>
+
+    <main class="app-shell">
+      <section class="panel">
+        <header>
+          <p class="eyebrow">GAMECOPIER</p>
+          <h1>Advanced Backup UI</h1>
+          <p class="subtitle">Generate an API key and prepare protected Roblox backups with a premium animated interface.</p>
+        </header>
+
+        <div class="grid">
+          <label>
+            <span>API Key</span>
+            <input id="apiKey" type="text" value="GC-4e8Nn1zWOahmyof3MwjwAgS6Sy3uC_" />
+          </label>
+
+          <label>
+            <span>Source Game File</span>
+            <input id="source" type="text" value="./SpaceAdventure.rbxl" />
+          </label>
+
+          <label>
+            <span>Output Folder</span>
+            <input id="outDir" type="text" value="./backups" />
+          </label>
+        </div>
+
+        <div class="actions">
+          <button id="generateKey" class="btn btn-secondary">Generate Key</button>
+          <button id="copyGame" class="btn btn-primary">
+            <span class="btn-text">Backup Queued</span>
+            <span class="btn-shine" aria-hidden="true"></span>
+          </button>
+        </div>
+
+        <pre id="status" class="status">[8:08:13 PM] Prepared backup command for ./SpaceAdventure.rbxl → ./backups</pre>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
